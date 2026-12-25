@@ -1,0 +1,22 @@
+[Unit]
+Description=WatchYourLAN Device Monitor
+After=network.target
+
+[Service]
+Type=simple
+User=watchyourlan-sso
+Group=watchyourlan-sso
+ExecStart=/usr/local/watchyourlan-sso/bin/watchyourlan-sso
+Environment=DATA_DIR=/usr/local/watchyourlan-sso/data
+MemoryMax=256M
+CPUQuota=50%
+LimitNOFILE=65536
+LimitNPROC=128
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/usr/local/watchyourlan-sso/data /usr/local/watchyourlan-sso/logs /var/api -/tmp/api
+PrivateDevices=true
+
+[Install]
+WantedBy=multi-user.target
