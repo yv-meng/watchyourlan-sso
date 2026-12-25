@@ -1,0 +1,181 @@
+[zh-cn]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: WatchYourLAN 的 TOS 认证网关、访问审计与 webhook 事件入口；把主机上线/离线/发现/端口/扫描事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: WatchYourLAN 的 TOS 认证网关、访问审计与 webhook 事件入口；把主机上线/离线/发现/端口/扫描事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: WatchYourLAN 的 TOS 认证网关、访问审计与 webhook 事件入口；把主机上线/离线/发现/端口/扫描事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: WatchYourLAN 的 TOS 认证网关、访问审计与 webhook 事件入口；把主机上线/离线/发现/端口/扫描事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "WatchYourLAN Device Monitor"
+auth = "Awa"
+descript = "WatchYourLAN Device Monitor: TOS-authenticated gateway, access audit and webhook event bridge for WatchYourLAN. Normalizes host online/offline/discovery, port and scan events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/watchyourlan-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
